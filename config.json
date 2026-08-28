@@ -1,0 +1,44 @@
+{
+  "chain": "bsc",
+  "protocol": "uniswap_v3",
+  "pool": "0x28df0835942396b7a1b7ae1cd068728e6ddbbafd",
+  "fee_tier_units": 500,
+  "token0_symbol": "BTCB",
+  "token0_address": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+  "token1_symbol": "WBNB",
+  "token1_address": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+  "token_decimals": 18,
+  "quote_asset": "USD",
+  "max_allocation_usd": "6",
+  "max_position_pct": "1.00",
+  "range_width_pct": "0.15",
+  "rebalance_check_interval_days": 7,
+  "rebalance_trigger_pct": "0.12",
+  "max_rebalances_per_30d": 0,
+  "rebalance_window_days": 30,
+  "min_net_rebalance_benefit_usd": "0.50",
+  "estimated_rebalance_cost_pct_of_position": "0.05",
+  "min_deploy_fraction_of_max": "0.10",
+  "max_slippage": "0.01",
+  "campaign_ends_at": "2026-11-26T10:26:21Z",
+  "force_action": "",
+  "force_position_id": null,
+  "token_funding": [
+    {
+      "symbol": "BTCB",
+      "address": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+      "amount": "3",
+      "amount_type": "usd"
+    },
+    {
+      "symbol": "WBNB",
+      "address": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+      "amount": "3",
+      "amount_type": "usd"
+    }
+  ],
+  "anvil_funding": {
+    "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c": 1,
+    "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c": 1
+  }
+}

@@ -1,0 +1,10 @@
+[project]
+name = "btcb_wbnb_balanced_lp"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "almanak>=2.26.2",
+]
+
+[tool.almanak.run]
+interval = 60
